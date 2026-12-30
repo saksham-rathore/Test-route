@@ -29,10 +29,10 @@ export default function RootLayout({
       <body>
         <Navbar />
         {children}
+
         <Script
-          src="https://t.raah.dev/script.js"
-          data-pid="proj_la5c1b1mru0b37c6"
-          data-domain="test-route-psi.vercel.app"
+          src="https://tracker.samrathore07062007.workers.dev/trail.js"
+          data-site="site_6fff488efc8b42bf9fdf0bfb398f9bc9"
           strategy="afterInteractive"
         />
       </body>
