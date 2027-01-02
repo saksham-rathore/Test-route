@@ -29,7 +29,7 @@ export default function RootLayout({
         <script
           defer
           src="http://localhost:8787/trail.js"
-          data-site="site_5af9d10c22b9472ca1af8927b6df1375"
+          data-site="site_da71ec7a8b0c43928ff53ddfdd1d338c"
         />
       </head>
       <body>
